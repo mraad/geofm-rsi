@@ -1,0 +1,24 @@
+{
+  "model": {
+    "name": "TabICLv2",
+    "package": "tabicl==2.2.0",
+    "n_estimators": 4,
+    "random_state": 0,
+    "checkpoints": [
+      "tabicl-regressor-v2-20260212.ckpt",
+      "tabicl-classifier-v2-20260212.ckpt"
+    ]
+  },
+  "code_sha256": {
+    "procgen.py": "f2583e1b90655caf5798a89a335365e84725e0c2aaa89c1c8c593b8cad822cdb",
+    "harness.py": "5c5223ef7c452af55fd9459ef77f14f2e4e34b39cfa07fd5cfe8d4b2aebcb33c",
+    "table.py": "8b0d7383337419bc868687b9d6e8d22f6ce016dc2b243d7004d9aa10f1fe6a6a"
+  },
+  "protocol": {
+    "samples": 400,
+    "blocks": 5,
+    "folds": 5,
+    "neighbours_slx": 8,
+    "loss_cap": 10.0
+  }
+}

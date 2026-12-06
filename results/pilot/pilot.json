@@ -1,0 +1,85 @@
+{
+  "concurrency": [
+    {
+      "per_gpu": 1,
+      "workers": 8,
+      "evaluations": 48,
+      "wall_s": 38.47738897497766,
+      "evaluations_per_s": 1.2474858944097018,
+      "mean_s_per_evaluation_in_worker": 4.626011507509247
+    },
+    {
+      "per_gpu": 3,
+      "workers": 24,
+      "evaluations": 144,
+      "wall_s": 47.20572725497186,
+      "evaluations_per_s": 3.050477312259466,
+      "mean_s_per_evaluation_in_worker": 4.985566718393481
+    },
+    {
+      "per_gpu": 6,
+      "workers": 48,
+      "evaluations": 288,
+      "wall_s": 58.664969437988475,
+      "evaluations_per_s": 4.9092329333679965,
+      "mean_s_per_evaluation_in_worker": 6.119737482669532
+    }
+  ],
+  "determinism": [
+    {
+      "key": [
+        9001,
+        "gauss_smooth",
+        "global|xy|none|0.0|raw"
+      ],
+      "first": 1.5754752433709986,
+      "again": 1.5754752433709986
+    },
+    {
+      "key": [
+        9001,
+        "gauss_linear",
+        "global|none|none|0.0|raw"
+      ],
+      "first": 2.108273963770445,
+      "again": 2.108273963770445
+    },
+    {
+      "key": [
+        9001,
+        "gauss_step",
+        "local|xy_rot|none|0.0|raw"
+      ],
+      "first": 2.391267292374326,
+      "again": 2.391267292374326
+    },
+    {
+      "key": [
+        9001,
+        "binary_smooth",
+        "global|xy|none|0.0|raw"
+      ],
+      "first": 1.0283918174545168,
+      "again": 1.0283918174545168
+    },
+    {
+      "key": [
+        9001,
+        "poisson_smooth",
+        "global|xy_rot|none|0.0|raw"
+      ],
+      "first": 1.2388717695845983,
+      "again": 1.2388717695845983
+    },
+    {
+      "key": [
+        9001,
+        "poisson_smooth",
+        "local|none|none|0.0|raw"
+      ],
+      "first": 1.2143075234110752,
+      "again": 1.2143075234110752
+    }
+  ],
+  "identical": true
+}
